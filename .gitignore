@@ -1,0 +1,37 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# 依赖
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+integrations/asr/models/
+
+# 环境变量与密钥
+.env
+.env.*
+
+# 构建产物
+dist/
+build/
+.gradle/
+
+# 日志与系统文件
+*.log
+.ai-hear/
+.DS_Store
+Thumbs.db
+*.lnk
+
+# 编辑器 / 工作区
+.idea/
+.vscode/
+.trae/
+.screenshots/
+
+# 本地 MCP 配置（含本机绝对路径）
+.mcp.json
+.cursor/
+*.bak-*
